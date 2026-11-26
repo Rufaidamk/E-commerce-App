@@ -10,10 +10,10 @@ import Verify from './pages/Verify';
 import PlaceOrder from './pages/PlaceOrder';
 import Cart from './pages/Cart';
 import About from './pages/About';
-import Navbar from './Components/Navbar';
+import Navbar from './components/Navbar';
 
-import Footer from './Components/Footer';
-import SearchBar from './Components/SearchBar';
+import Footer from './components/Footer';
+import SearchBar from './components/SearchBar';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 const App = () => {

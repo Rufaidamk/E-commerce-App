@@ -2,9 +2,9 @@ import React, { useState } from "react";
 import { useContext } from "react";
 import { ShopContext } from "../context/ShopContext";
 import { useEffect } from "react";
-import Title from "../Components/Title";
+import Title from "../components/Title";
 import { assets } from "../assets/frontend_assets/assets";
-import CartTotal from "../Components/CartTotal";
+import CartTotal from "../components/CartTotal";
 
 const Cart = () => {
   const { products, currency, cartItems, updateQuantity, navigate } =
