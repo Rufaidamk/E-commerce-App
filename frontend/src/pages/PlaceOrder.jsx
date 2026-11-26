@@ -1,6 +1,6 @@
 import React, { useContext } from 'react'
-import Title from '../Components/Title'
-import CartTotal from '../Components/CartTotal'
+import Title from '../components/Title'
+import CartTotal from '../components/CartTotal'
 import { assets } from '../assets/frontend_assets/assets'
 import { useState } from 'react'
 import { ShopContext } from '../context/ShopContext'

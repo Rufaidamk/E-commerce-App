@@ -1,7 +1,7 @@
 import React, { useEffect,useContext, useState } from 'react'
 import { useCallback } from 'react'
 import { ShopContext } from '../context/ShopContext'
-import Title from '../Components/Title';
+import Title from '../components/Title';
 import { products } from '../assets/frontend_assets/assets';
 
 import axios from 'axios';
